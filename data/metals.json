@@ -7,24 +7,24 @@
     "currency": "JPY",
     "unit": "g"
   },
-  "marketTimestamp": "2026-12-04T05:54:10.893Z",
-  "updatedAt": "2026-12-04T05:55:16Z",
-  "marketDateJst": "2026-12-04",
-  "previousMarketDateJst": "2026-12-03",
+  "marketTimestamp": "2026-12-07T08:57:05.335Z",
+  "updatedAt": "2026-12-07T08:57:53Z",
+  "marketDateJst": "2026-12-07",
+  "previousMarketDateJst": "2026-12-04",
   "spotPerGram": {
+    "gold": 19571.0471,
+    "silver": 237.7055,
+    "platinum": 7201.1135
+  },
+  "previousSpotPerGram": {
     "gold": 18854.7255,
     "silver": 224.4702,
     "platinum": 6787.9957
   },
-  "previousSpotPerGram": {
-    "gold": 18903.1651,
-    "silver": 235.2851,
-    "platinum": 7031.9122
-  },
   "changeFromPreviousDayPerGram": {
-    "gold": -48.4396,
-    "silver": -10.8149,
-    "platinum": -243.9165
+    "gold": 716.3216,
+    "silver": 13.2353,
+    "platinum": 413.1178
   },
   "historyRetentionYears": 5,
   "historyDaily": [
@@ -859,55 +859,63 @@
         "silver": 224.4702,
         "platinum": 6787.9957
       }
+    },
+    {
+      "date": "2026-12-07",
+      "spotPerGram": {
+        "gold": 19571.0471,
+        "silver": 237.7055,
+        "platinum": 7201.1135
+      }
     }
   ],
   "gamePricesPerGram": {
-    "K18": 16260,
-    "Pt900": 7030,
-    "SV925": 270
+    "K18": 16880,
+    "Pt900": 7450,
+    "SV925": 286
   },
   "gamePurchasePricesPerGram": {
-    "K18": 16260,
-    "Pt900": 7030,
-    "SV925": 270
+    "K18": 16880,
+    "Pt900": 7450,
+    "SV925": 286
   },
   "gameSellPricesPerGram": {
-    "K18": 13860,
-    "Pt900": 5740,
-    "SV925": 187
+    "K18": 14380,
+    "Pt900": 6090,
+    "SV925": 198
   },
   "gamePurchasePrices": {
     "gold": {
       "alloy": "K18",
       "grams": 1,
-      "price": 16260
+      "price": 16880
     },
     "platinum": {
       "alloy": "Pt900",
       "grams": 1,
-      "price": 7030
+      "price": 7450
     },
     "silver": {
       "alloy": "SV925",
       "grams": 1,
-      "price": 270
+      "price": 286
     }
   },
   "gameSellPrices": {
     "gold": {
       "alloy": "K18",
       "grams": 1,
-      "price": 13860
+      "price": 14380
     },
     "platinum": {
       "alloy": "Pt900",
       "grams": 1,
-      "price": 5740
+      "price": 6090
     },
     "silver": {
       "alloy": "SV925",
       "grams": 1,
-      "price": 187
+      "price": 198
     }
   },
   "calculation": {

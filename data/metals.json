@@ -7,14 +7,14 @@
     "currency": "JPY",
     "unit": "g"
   },
-  "marketTimestamp": "2026-12-07T16:56:16.592Z",
-  "updatedAt": "2026-12-07T16:56:42Z",
+  "marketTimestamp": "2026-12-08T11:15:05.154Z",
+  "updatedAt": "2026-12-08T11:17:25Z",
   "marketDateJst": "2026-12-08",
   "previousMarketDateJst": "2026-12-07",
   "spotPerGram": {
-    "gold": 19384.5046,
-    "silver": 231.5583,
-    "platinum": 7020.654
+    "gold": 19538.3937,
+    "silver": 235.6216,
+    "platinum": 7026.0842
   },
   "previousSpotPerGram": {
     "gold": 19571.0471,
@@ -22,9 +22,9 @@
     "platinum": 7201.1135
   },
   "changeFromPreviousDayPerGram": {
-    "gold": -186.5425,
-    "silver": -6.1472,
-    "platinum": -180.4595
+    "gold": -32.6534,
+    "silver": -2.0839,
+    "platinum": -175.0293
   },
   "historyRetentionYears": 5,
   "historyDaily": [
@@ -871,32 +871,32 @@
     {
       "date": "2026-12-08",
       "spotPerGram": {
-        "gold": 19384.5046,
-        "silver": 231.5583,
-        "platinum": 7020.654
+        "gold": 19538.3937,
+        "silver": 235.6216,
+        "platinum": 7026.0842
       }
     }
   ],
   "gamePricesPerGram": {
-    "K18": 16720,
+    "K18": 16850,
     "Pt900": 7270,
-    "SV925": 278
+    "SV925": 283
   },
   "gamePurchasePricesPerGram": {
-    "K18": 16720,
+    "K18": 16850,
     "Pt900": 7270,
-    "SV925": 278
+    "SV925": 283
   },
   "gameSellPricesPerGram": {
-    "K18": 14250,
+    "K18": 14360,
     "Pt900": 5940,
-    "SV925": 193
+    "SV925": 196
   },
   "gamePurchasePrices": {
     "gold": {
       "alloy": "K18",
       "grams": 1,
-      "price": 16720
+      "price": 16850
     },
     "platinum": {
       "alloy": "Pt900",
@@ -906,14 +906,14 @@
     "silver": {
       "alloy": "SV925",
       "grams": 1,
-      "price": 278
+      "price": 283
     }
   },
   "gameSellPrices": {
     "gold": {
       "alloy": "K18",
       "grams": 1,
-      "price": 14250
+      "price": 14360
     },
     "platinum": {
       "alloy": "Pt900",
@@ -923,7 +923,7 @@
     "silver": {
       "alloy": "SV925",
       "grams": 1,
-      "price": 193
+      "price": 196
     }
   },
   "calculation": {

@@ -7,14 +7,14 @@
     "currency": "JPY",
     "unit": "g"
   },
-  "marketTimestamp": "2026-12-09T18:55:10.833Z",
-  "updatedAt": "2026-12-09T18:55:27Z",
+  "marketTimestamp": "2026-12-10T14:50:07.638Z",
+  "updatedAt": "2026-12-10T14:51:45Z",
   "marketDateJst": "2026-12-10",
   "previousMarketDateJst": "2026-12-09",
   "spotPerGram": {
-    "gold": 19619.4465,
-    "silver": 238.2352,
-    "platinum": 7113.0401
+    "gold": 19614.9006,
+    "silver": 235.1705,
+    "platinum": 7032.4429
   },
   "previousSpotPerGram": {
     "gold": 19588.1637,
@@ -22,9 +22,9 @@
     "platinum": 7043.58
   },
   "changeFromPreviousDayPerGram": {
-    "gold": 31.2828,
-    "silver": 3.7491,
-    "platinum": 69.4601
+    "gold": 26.7369,
+    "silver": 0.6844,
+    "platinum": -11.1371
   },
   "historyRetentionYears": 5,
   "historyDaily": [
@@ -887,26 +887,26 @@
     {
       "date": "2026-12-10",
       "spotPerGram": {
-        "gold": 19619.4465,
-        "silver": 238.2352,
-        "platinum": 7113.0401
+        "gold": 19614.9006,
+        "silver": 235.1705,
+        "platinum": 7032.4429
       }
     }
   ],
   "gamePricesPerGram": {
     "K18": 16920,
-    "Pt900": 7360,
-    "SV925": 286
+    "Pt900": 7280,
+    "SV925": 283
   },
   "gamePurchasePricesPerGram": {
     "K18": 16920,
-    "Pt900": 7360,
-    "SV925": 286
+    "Pt900": 7280,
+    "SV925": 283
   },
   "gameSellPricesPerGram": {
     "K18": 14420,
-    "Pt900": 6020,
-    "SV925": 198
+    "Pt900": 5950,
+    "SV925": 196
   },
   "gamePurchasePrices": {
     "gold": {
@@ -917,12 +917,12 @@
     "platinum": {
       "alloy": "Pt900",
       "grams": 1,
-      "price": 7360
+      "price": 7280
     },
     "silver": {
       "alloy": "SV925",
       "grams": 1,
-      "price": 286
+      "price": 283
     }
   },
   "gameSellPrices": {
@@ -934,12 +934,12 @@
     "platinum": {
       "alloy": "Pt900",
       "grams": 1,
-      "price": 6020
+      "price": 5950
     },
     "silver": {
       "alloy": "SV925",
       "grams": 1,
-      "price": 198
+      "price": 196
     }
   },
   "calculation": {

@@ -7,14 +7,14 @@
     "currency": "JPY",
     "unit": "g"
   },
-  "marketTimestamp": "2026-12-18T05:55:03.731Z",
-  "updatedAt": "2026-12-18T05:55:35Z",
+  "marketTimestamp": "2026-12-18T11:15:11.634Z",
+  "updatedAt": "2026-12-18T11:16:00Z",
   "marketDateJst": "2026-12-18",
   "previousMarketDateJst": "2026-12-17",
   "spotPerGram": {
-    "gold": 19004.3493,
-    "silver": 221.0467,
-    "platinum": 6808.1886
+    "gold": 18953.9392,
+    "silver": 221.0874,
+    "platinum": 6768.2645
   },
   "previousSpotPerGram": {
     "gold": 19142.5999,
@@ -22,9 +22,9 @@
     "platinum": 6831.4906
   },
   "changeFromPreviousDayPerGram": {
-    "gold": -138.2506,
-    "silver": -3.6102,
-    "platinum": -23.302
+    "gold": -188.6607,
+    "silver": -3.5695,
+    "platinum": -63.2261
   },
   "historyRetentionYears": 5,
   "historyDaily": [
@@ -943,37 +943,37 @@
     {
       "date": "2026-12-18",
       "spotPerGram": {
-        "gold": 19004.3493,
-        "silver": 221.0467,
-        "platinum": 6808.1886
+        "gold": 18953.9392,
+        "silver": 221.0874,
+        "platinum": 6768.2645
       }
     }
   ],
   "gamePricesPerGram": {
-    "K18": 16390,
-    "Pt900": 7050,
+    "K18": 16350,
+    "Pt900": 7010,
     "SV925": 266
   },
   "gamePurchasePricesPerGram": {
-    "K18": 16390,
-    "Pt900": 7050,
+    "K18": 16350,
+    "Pt900": 7010,
     "SV925": 266
   },
   "gameSellPricesPerGram": {
-    "K18": 13970,
-    "Pt900": 5760,
+    "K18": 13930,
+    "Pt900": 5730,
     "SV925": 184
   },
   "gamePurchasePrices": {
     "gold": {
       "alloy": "K18",
       "grams": 1,
-      "price": 16390
+      "price": 16350
     },
     "platinum": {
       "alloy": "Pt900",
       "grams": 1,
-      "price": 7050
+      "price": 7010
     },
     "silver": {
       "alloy": "SV925",
@@ -985,12 +985,12 @@
     "gold": {
       "alloy": "K18",
       "grams": 1,
-      "price": 13970
+      "price": 13930
     },
     "platinum": {
       "alloy": "Pt900",
       "grams": 1,
-      "price": 5760
+      "price": 5730
     },
     "silver": {
       "alloy": "SV925",

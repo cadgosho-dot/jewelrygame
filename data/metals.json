@@ -7,14 +7,14 @@
     "currency": "JPY",
     "unit": "g"
   },
-  "marketTimestamp": "2027-01-01T07:39:03.669Z",
-  "updatedAt": "2027-01-01T07:39:42Z",
+  "marketTimestamp": "2027-01-01T13:37:03.510Z",
+  "updatedAt": "2027-01-01T13:37:23Z",
   "marketDateJst": "2027-01-01",
   "previousMarketDateJst": "2026-12-31",
   "spotPerGram": {
-    "gold": 18718.6592,
-    "silver": 221.4725,
-    "platinum": 7606.0099
+    "gold": 18718.5655,
+    "silver": 221.4714,
+    "platinum": 7605.9718
   },
   "previousSpotPerGram": {
     "gold": 18564.2314,
@@ -22,9 +22,9 @@
     "platinum": 7533.8961
   },
   "changeFromPreviousDayPerGram": {
-    "gold": 154.4278,
-    "silver": 2.115,
-    "platinum": 72.1138
+    "gold": 154.3341,
+    "silver": 2.1139,
+    "platinum": 72.0757
   },
   "historyRetentionYears": 5,
   "historyDaily": [
@@ -1023,9 +1023,9 @@
     {
       "date": "2027-01-01",
       "spotPerGram": {
-        "gold": 18718.6592,
-        "silver": 221.4725,
-        "platinum": 7606.0099
+        "gold": 18718.5655,
+        "silver": 221.4714,
+        "platinum": 7605.9718
       }
     }
   ],
